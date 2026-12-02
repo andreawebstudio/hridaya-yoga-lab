@@ -39,6 +39,18 @@
 
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* SERVIZI — elenco nascosto dietro "Scopri di più" */
+  document.querySelectorAll('.service__toggle').forEach(function (btn) {
+    var card = btn.closest('.service');
+    var label = btn.querySelector('span');
+    btn.addEventListener('click', function () {
+      var open = btn.getAttribute('aria-expanded') !== 'true';
+      btn.setAttribute('aria-expanded', String(open));
+      card.classList.toggle('is-open', open);
+      label.textContent = open ? 'Mostra meno' : 'Scopri di più';
+    });
+  });
+
   /* FORMA — modal con il calendario */
   var dialog = document.getElementById('forma-dialog');
   var cover = document.querySelector('.forma-cover');
