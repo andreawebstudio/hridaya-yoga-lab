@@ -6,7 +6,7 @@
 :root {
   --white: #FFFFFF;
   --sage: #A4A969;
-  --cream: #FEE0AA;
+  --cream: #F6EDDE;
   --deep: #343B12;      /* verde oliva profondo per titoli su sfondi colorati */
   --ink: #111111;       /* testi */
   --olive: #5E6A20;
@@ -151,7 +151,7 @@ h2 em, h1 em { font-style: italic; }
 /* Salvia #A4A969: titoli in verde oliva profondo per un contrasto adeguato */
 .section--sage { background-color: var(--sage); --title: var(--deep); --eyebrow: var(--deep); --em: var(--deep); }
 
-/* Crema #FEE0AA: titoli e minititoli in verde #5E6A20, testi neri */
+/* Crema #F6EDDE: titoli e minititoli in verde #5E6A20, testi neri */
 .section--cream { background-color: var(--cream); --title: var(--olive); --eyebrow: var(--olive); --em: var(--terracotta); }
 .section--sage .divider, .section--cream .divider { color: currentColor; }
 /* Dentro box, card, tendine e modulo tornano i colori standard su fondo chiaro */
